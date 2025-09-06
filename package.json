@@ -1,0 +1,33 @@
+{
+  "name": "electron-react-dashboard",
+  "version": "1.0.0",
+  "main": "electron.main.js",
+  "scripts": {
+    "dev": "vite",
+    "build:ui": "vite build",
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "build": {
+    "appId": "com.example.dashboard",
+    "files": [
+      "dist/**/*",
+      "electron.main.js",
+      "preload.js",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    }
+  }
+}
